@@ -23,11 +23,25 @@
           "settings": {
             "product": "rhinestones-sample-card-page-size"
           }
+        },
+        "promo_leplexis": {
+          "type": "promo",
+          "settings": {
+            "image_width": 35,
+            "column_span": 3,
+            "caption": "Our sister studio",
+            "heading": "Rather have it made for you?",
+            "text": "<p>Leplexis makes custom competition costumes for dance, figure skating, gymnastics, cheer and synchronized swimming. Sewn to measure in Metro Vancouver and shipped across Canada.</p>",
+            "button_label": "Visit Leplexis",
+            "link": "https://www.leplexis.com/",
+            "open_in_new_tab": true
+          }
         }
       },
       "block_order": [
         "product_WAtXUB",
-        "product_MP3BgU"
+        "product_MP3BgU",
+        "promo_leplexis"
       ],
       "name": "ASE Featured Products",
       "settings": {
