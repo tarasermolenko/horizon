@@ -64,7 +64,14 @@
           >
             <div class="ase-promo-card__media">
               {%- if block.settings.link != blank -%}
-                <a href="{{ block.settings.link }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                <a
+                  href="{{ block.settings.link }}"
+                  {% if block.settings.open_in_new_tab %}
+                    target="_blank" rel="noopener"
+                  {% endif %}
+                  tabindex="-1"
+                  aria-hidden="true"
+                >
               {%- endif -%}
               {%- if block.settings.image != blank -%}
                 {{

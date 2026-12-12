@@ -29,12 +29,12 @@
           "settings": {
             "image_width": 35,
             "column_span": 3,
-            "caption": "Our sister studio",
+            "caption": "Custom sewing",
             "heading": "Rather have it made for you?",
-            "text": "<p>Leplexis makes custom competition costumes for dance, figure skating, gymnastics, cheer and synchronized swimming. Sewn to measure in Metro Vancouver and shipped across Canada.</p>",
-            "button_label": "Visit Leplexis",
-            "link": "https://www.leplexis.com/",
-            "open_in_new_tab": true
+            "text": "<p>Find sewing studios that make competition costumes to measure, starting with our sister studio Leplexis.</p>",
+            "button_label": "See sewing providers",
+            "link": "/pages/custom-sewing-providers",
+            "open_in_new_tab": false
           }
         }
       },

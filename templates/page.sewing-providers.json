@@ -1,0 +1,35 @@
+{
+  "sections": {
+    "main": {
+      "type": "ase-sewing-providers",
+      "blocks": {
+        "provider_leplexis": {
+          "type": "provider",
+          "settings": {
+            "name": "Leplexis",
+            "location": "Metro Vancouver, ships across Canada",
+            "description": "<p>Custom competition costumes made to measure for dance, figure skating, gymnastics, cheer and synchronized swimming.</p>",
+            "asset_image": "leplexis-skating-dress.jpg",
+            "link": "https://www.leplexis.com/",
+            "button_label": "Visit Leplexis",
+            "open_in_new_tab": true
+          }
+        }
+      },
+      "block_order": [
+        "provider_leplexis"
+      ],
+      "settings": {
+        "heading": "Custom sewing providers",
+        "intro": "<p>Rather have your costume made for you? These sewing studios make custom pieces to measure.</p>",
+        "section_width": "page-width",
+        "background_color": "",
+        "padding-block-start": 40,
+        "padding-block-end": 48
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
