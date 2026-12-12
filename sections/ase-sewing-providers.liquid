@@ -9,7 +9,8 @@
 
   A provider's photo is the picked image. Until one is picked, the
   "Theme image file" setting can name a photo bundled in assets/ (used for
-  Leplexis, whose photo ships with the theme).
+  Leplexis, whose photo ships with the theme). With neither, the card is
+  text only.
 {% endcomment %}
 
 {% liquid
@@ -55,8 +56,14 @@
           if block.settings.link != blank
             assign has_link = true
           endif
+
+          assign has_media = false
+          if block.settings.image != blank or block.settings.asset_image != blank
+            assign has_media = true
+          endif
         -%}
-        <li class="ase-provider" {{ block.shopify_attributes }}>
+        <li class="ase-provider{% unless has_media %} ase-provider--no-image{% endunless %}" {{ block.shopify_attributes }}>
+          {%- if has_media -%}
           <div class="ase-provider__media">
             {%- if has_link -%}
               <a
@@ -88,15 +95,12 @@
                 alt="{{ block.settings.name | escape }}"
                 loading="lazy"
               >
-            {%- else -%}
-              <div class="ase-provider__image ase-provider__image--placeholder">
-                {{ 'image' | placeholder_svg_tag }}
-              </div>
             {%- endif -%}
             {%- if has_link -%}
               </a>
             {%- endif -%}
           </div>
+          {%- endif -%}
 
           <div class="ase-provider__content">
             {%- if block.settings.tag != blank -%}
@@ -195,10 +199,10 @@
     object-fit: cover;
   }
 
-  .ase-provider__image--placeholder svg {
-    width: 100%;
-    height: 100%;
-    background: color-mix(in srgb, currentColor 8%, transparent);
+  /* Providers without a photo: text only, full card width */
+  .ase-provider--no-image {
+    grid-template-columns: 1fr;
+    padding: 24px;
   }
 
   .ase-provider__content {

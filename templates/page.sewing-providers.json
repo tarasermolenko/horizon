@@ -14,10 +14,46 @@
             "button_label": "Visit Leplexis",
             "open_in_new_tab": true
           }
+        },
+        "provider_crystal_motion": {
+          "type": "provider",
+          "settings": {
+            "name": "Crystal Motion Designs",
+            "location": "Northern BC",
+            "description": "<p>Custom figure skating dresses.</p>",
+            "link": "https://www.instagram.com/crystal_motion_designs/",
+            "button_label": "View on Instagram",
+            "open_in_new_tab": true
+          }
+        },
+        "provider_riddell": {
+          "type": "provider",
+          "settings": {
+            "name": "Riddell Designs",
+            "location": "",
+            "description": "<p>Susan Riddell designs custom costumes for dance and skating.</p>",
+            "link": "https://www.instagram.com/riddell_designs/",
+            "button_label": "View on Instagram",
+            "open_in_new_tab": true
+          }
+        },
+        "provider_couture_mb": {
+          "type": "provider",
+          "settings": {
+            "name": "Couture MB Costumes",
+            "location": "",
+            "description": "<p>Ready-to-ship, build-your-own and custom costumes, plus embellishments.</p>",
+            "link": "https://www.instagram.com/couturembcostumes/",
+            "button_label": "View on Instagram",
+            "open_in_new_tab": true
+          }
         }
       },
       "block_order": [
-        "provider_leplexis"
+        "provider_leplexis",
+        "provider_crystal_motion",
+        "provider_riddell",
+        "provider_couture_mb"
       ],
       "settings": {
         "heading": "Custom sewing providers",
