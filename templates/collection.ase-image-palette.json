@@ -269,7 +269,11 @@
           "premium-dmc-sew-on-square-crystal",
           "premium-dmc-sew-on-triangle-crystal",
           "premium-dmc-sew-on-baguette-crystal",
-          "premium-dmc-sew-on-rectangular-crystal"
+          "premium-dmc-sew-on-rectangular-crystal",
+          "premium-dmc-sew-on-diamond-leaf-crystal",
+          "premium-dmc-sew-on-emerald-cut-crystal",
+          "premium-dmc-sew-on-galactic-crystal",
+          "premium-dmc-sew-on-hexagon-crystal"
         ],
         "heading": "Shop by shape",
         "heading_font_size": 16,
