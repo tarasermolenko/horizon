@@ -115,16 +115,42 @@
             {%- if block.settings.description != blank -%}
               <div class="ase-provider__description rte">{{ block.settings.description }}</div>
             {%- endif -%}
-            {%- if has_link and block.settings.button_label != blank -%}
-              <a
-                class="ase-provider__button button"
-                href="{{ block.settings.link }}"
-                {% if block.settings.open_in_new_tab %}
-                  target="_blank" rel="noopener"
-                {% endif %}
-              >
-                {{- block.settings.button_label -}}
-              </a>
+            {%- liquid
+              assign show_button = false
+              if has_link and block.settings.button_label != blank
+                assign show_button = true
+              endif
+
+              assign show_button_2 = false
+              if block.settings.link_2 != blank and block.settings.button_label_2 != blank
+                assign show_button_2 = true
+              endif
+            -%}
+            {%- if show_button or show_button_2 -%}
+              <div class="ase-provider__buttons">
+                {%- if show_button -%}
+                  <a
+                    class="ase-provider__button button"
+                    href="{{ block.settings.link }}"
+                    {% if block.settings.open_in_new_tab %}
+                      target="_blank" rel="noopener"
+                    {% endif %}
+                  >
+                    {{- block.settings.button_label -}}
+                  </a>
+                {%- endif -%}
+                {%- if show_button_2 -%}
+                  <a
+                    class="ase-provider__button button-secondary"
+                    href="{{ block.settings.link_2 }}"
+                    {% if block.settings.open_in_new_tab %}
+                      target="_blank" rel="noopener"
+                    {% endif %}
+                  >
+                    {{- block.settings.button_label_2 -}}
+                  </a>
+                {%- endif -%}
+              </div>
             {%- endif -%}
           </div>
         </li>
@@ -239,8 +265,14 @@
     margin-top: 0.75em;
   }
 
-  .ase-provider__button {
+  .ase-provider__buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
     margin-top: 6px;
+  }
+
+  .ase-provider__button {
     text-decoration: none;
   }
 {% endstylesheet %}
@@ -358,9 +390,20 @@
           "default": "Visit website"
         },
         {
+          "type": "url",
+          "id": "link_2",
+          "label": "Second link",
+          "info": "Optional, for example a Facebook page"
+        },
+        {
+          "type": "text",
+          "id": "button_label_2",
+          "label": "Second button label"
+        },
+        {
           "type": "checkbox",
           "id": "open_in_new_tab",
-          "label": "Open website in new tab",
+          "label": "Open links in new tab",
           "default": true
         }
       ]
